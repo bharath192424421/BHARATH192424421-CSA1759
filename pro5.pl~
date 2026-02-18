@@ -1,0 +1,16 @@
+planet(mercury,rocky,small,hot,closest_to_sun).
+planet(venus,rocky,small,hot,SECOND_closest_to_sun).
+planet(earth,rocky,medium,temperature,THIRD_closest_to_sun).
+planet(mars,rocky,small,clod,FOURTH_closest_to_sun).
+planet(jupiter,gas_gaint,large,cold,FIVE_closest_to_sun).
+planet(sarturn,gas_gaint,large,cold,SICX_closest_to_sun).
+planet(uranus,ice_gaint,large,cold,SEV_closest_to_sun).
+planet(neptune,ice_gaint,large,cold,EIGH_closest_to_sun).
+
+planet_properties(Name, Type, Size, Temp, Pos):-
+    planet(Name, Type, Size, Temp, Pos).
+
+
+
+
+
